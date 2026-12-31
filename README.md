@@ -50,3 +50,4 @@ is enough to check the syntax and produce artifacts.
 
 The batch loop uses `unchecked` only for the array index. Counter arithmetic
 stays checked so overflow protection is explicit and easy to follow.
+If you need a different increment step, wrap this registry in a caller contract.
